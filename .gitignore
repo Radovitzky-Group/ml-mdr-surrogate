@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+data/
+runs/
+*.h5
+*.hdf5
+*.pt
+*.pth
+.DS_Store

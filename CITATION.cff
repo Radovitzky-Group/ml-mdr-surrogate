@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript and software archive."
+title: "Manifold-Invariant Surrogate for Si-C-O Chemical Equilibrium"
+type: software
+license: MIT
+repository-code: "https://github.com/Radovitzky-Group/ml-mdr-surrogate"
+authors:
+  - family-names: Rulko
+    given-names: "Théo A."
+    affiliation: "Massachusetts Institute of Technology"
+  - family-names: Reyneke
+    given-names: Melinda
+    affiliation: "Massachusetts Institute of Technology"
+  - family-names: LoGrande
+    given-names: "Kevin A."
+    affiliation: "DEVCOM Army Research Laboratory"
+  - family-names: Radovitzky
+    given-names: "Raúl A."
+    affiliation: "Massachusetts Institute of Technology"
+preferred-citation:
+  type: article
+  title: "Manifold-Invariant Surrogate Models for Embedded Equilibrium Chemistry-Coupled Thermo-Chemo-Mechanics Simulations"
+  authors:
+    - family-names: Rulko
+      given-names: "Théo A."
+    - family-names: Reyneke
+      given-names: Melinda
+    - family-names: LoGrande
+      given-names: "Kevin A."
+    - family-names: Radovitzky
+      given-names: "Raúl A."
+  journal: "Physics of Fluids"
+  year: 2026
